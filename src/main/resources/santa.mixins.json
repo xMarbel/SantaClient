@@ -1,1 +1,1 @@
-{"required":true,"package":"santa","compatibilityLevel":"JAVA_21","client":["ItemModelMixin"],"injectors":{"defaultRequire":1}}
+{"required":false,"package":"santa","compatibilityLevel":"JAVA_21","client":["ItemModelMixin"],"injectors":{"defaultRequire":0}}

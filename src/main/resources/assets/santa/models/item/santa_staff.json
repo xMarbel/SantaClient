@@ -1,6 +1,1 @@
-{
-  "parent": "minecraft:item/handheld",
-  "textures": {
-    "layer0": "santa:item/santa_staff"
-  }
-}
+{"parent": "minecraft:item/handheld", "textures": {"layer0": "santa:item/santa_staff"}, "display": {"firstperson_righthand": {"rotation": [0, -90, 25], "translation": [0, 2, 0], "scale": [0.52, 0.52, 0.52]}, "firstperson_lefthand": {"rotation": [0, 90, -25], "translation": [0, 2, 0], "scale": [0.52, 0.52, 0.52]}}}
